@@ -30,7 +30,7 @@
             padding: 20px;
             display: flex;
             justify-content: center;
-            align-items: center;
+            align-items: start;
             min-height: 100vh;
             overflow: hidden;
             transition: background-color 0.4s ease, color 0.4s ease, font-family 0.4s ease;
@@ -68,7 +68,7 @@
             bottom: 10px;
             left: 10px;
             right: 10px;
-            width: 1000px;
+            width: 800px;
             z-index: 30;
             display: flex;
             align-items: stretch;
@@ -160,8 +160,8 @@
         }
 
         #album-art {
-            height: 100px;
-            width: 100px;
+            height: 120px;
+            width: 120px;
             border-radius: 6px;
             object-fit: cover;
             border: 1px solid var(--border-color);
@@ -405,11 +405,10 @@
 
         #playlist-modal {
             position: fixed;
-            bottom: -15px;
             left: 10px;
             right: 10px;
-            height: 10px;
-            top: auto;
+            height: 550px;
+            top: 220px;
             transform: translateY(0);
             width: auto;
             max-width: none;
@@ -423,7 +422,7 @@
             position: relative;
             border: 1px solid var(--border-color);
             width: 100%;
-            max-height: 60vh;
+            height: 100%;
             display: flex;
             flex-direction: column;
             box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
@@ -628,10 +627,6 @@
 
                     <div class="modal-header-top">
                         <h3 id="playlist-modal-title">Playlist</h3>
-                        <div style="display:flex; align-items:center; margin-left:auto; gap:8px;">
-                            <button id="shortcuts-btn" title="Keyboard Shortcuts" aria-label="Show shortcuts"><i class="fas fa-question-circle"></i></button>
-                            <button id="settings-btn" title="Settings" aria-label="Settings"><i class="fas fa-cog"></i></button>
-                        </div>
                     </div>
                     <div class="search-row">
                         <input type="text" id="playlist-search" placeholder="Search..." aria-label="Search playlist">
