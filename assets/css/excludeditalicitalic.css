@@ -1,0 +1,8 @@
+@font-face {
+	font-family: 'excludeditalicitalic';
+	src: url(../../assets/fonts/excludeditalicitalic-51e1d67889119a8316a3c765a9d60ab0.woff2) format('woff2'),
+	url(../../assets/fonts/excludeditalicitalic-885517d157409dfe9b7bb56e777a203b.woff) format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: auto;
+}
